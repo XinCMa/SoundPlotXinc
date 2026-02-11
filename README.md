@@ -101,6 +101,23 @@ python app.py
 3. **Play/Pause**: Independent playback for each audio stream
 4. **Download**: Export audio, spectrograms, and analysis PNGs
 
+### Export Data for Max/MSP
+
+After analysis finishes, export trajectory data (`original_points` and `synth_points`) to Max/MSP-friendly formats:
+
+```bash
+# Export from a saved /api/status JSON payload
+python export_max_data.py --input status.json --output-dir exports --prefix birdsong
+
+# Or poll a running server by task id and export when done
+python export_max_data.py --task-id <task_id> --api-base http://localhost:5000 --output-dir exports
+```
+
+This creates:
+- `*_original_points.json`, `*_synth_points.json`
+- `*_original_points.csv`, `*_synth_points.csv`
+- `*_combined_points.csv` (includes a `source` column for `original`/`synth`)
+
 ### Run Examples
 ```bash
 # Basic synthesis comparison
