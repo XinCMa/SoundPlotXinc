@@ -1,0 +1,27 @@
+<<<<<<< HEAD
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "Mehdi"
+  given-names: "Naqcho Ali"
+  orcid: "https://orcid.org/0009-0003-9548-3235"
+- family-names: "Adeel"
+  given-names: "Mohammad"
+- family-names: "Larik"
+  given-names: "Aizaz Ali"
+title: "SoundPlot: An Open-Source Framework for Birdsong Acoustic Analysis and Neural Synthesis"
+version: 1.0.0
+doi: 10.5281/zenodo.18298180
+date-released: 2026-01-19
+url: "https://github.com/naqchoalimehdi/SoundPlot-An-Open-Source-Framework-for-Birdsong-Acoustic-Analysis-and-Neural-Synthesis-"
+=======
+cff-version: 1.1.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: Naqcho Ali
+  given-names: Mehdi
+orcid: https://orcid.org/0009-0003-9548-3235
+title:naqchoalimehdi/SoundPlot-An-Open-Source-Framework-for-Birdsong-Acoustic-Analysis-and-Neural-Synthesis-: SoundPlot: Birdsong Acoustic Analysis & Neural Synthesis Framework
+version: 1.0.0
+date-released: 2026-01-19
+>>>>>>> 844f0261c3e1eac14e58244c7224f5620079640f
